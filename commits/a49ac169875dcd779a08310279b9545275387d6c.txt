@@ -1,0 +1,21 @@
+repository: serhii/omalauncher-widgets
+commit: a49ac169875dcd779a08310279b9545275387d6c
+date: 2026-12-03T13:45:37+02:00
+author: omalauncher <omalauncher@localhost>
+branches: main
+
+message:
+Add five omalauncher widgets and their helper scripts
+00-inbox: quick capture into the Obsidian vault inbox, edited in place.
+20-alerts: air-raid alert map of Ukraine from alerts.in.ua.
+70-linux-apps: the Linux windows that are open, each with a close button.
+76-engines: the state of the Strata LLM engines, streamed from llm-engines.
+77-pi: one-tap start of pi on the cloud model or a Strata engine.
+
+helpers/ holds the two scripts that the inbox and engines widgets call.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
