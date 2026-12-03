@@ -1,0 +1,17 @@
+repository: serhii/omalauncher-widgets
+commit: 6d8baf8f8e84ac194afe3186c8af1b9747a7fa63
+date: 2026-12-03T14:31:56+02:00
+author: omalauncher <omalauncher@localhost>
+branches: main
+
+message:
+Address the engines by their Tailscale names
+MagicDNS resolves pop-os-1 and dell-workstation, and the resolver in this
+system already points at the Tailscale DNS server. The widget pi and the
+probe llm-engines now use the names instead of the 100.x addresses.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com

@@ -1,7 +1,7 @@
 > Sanitized mirror of Forgejo `serhii/omalauncher-widgets`. Source code is not published here.
 >
 > Commit texts: `commits/`. Need the code? Email: sergeyalpatov1@gmail.com
-> Source: Forgejo `serhii/omalauncher-widgets` | Synced: 2026-12-03T12:08:00Z
+> Source: Forgejo `serhii/omalauncher-widgets` | Synced: 2026-12-03T12:32:02Z
 
 ---
 
@@ -95,14 +95,15 @@ thinking level and open the last session again.
 
 ## Configuration
 
+The widgets address the engines by their Tailscale names, `pop-os-1` and
+`dell-workstation`. MagicDNS resolves these names. The resolver configuration
+(`resolv.conf`) points at the Tailscale DNS server and has the search domain.
+
 Change the engine addresses in two places:
 
 - `helpers/llm-engines`, the variable `ENGINES`. Or set `$LLM_ENGINES`:
   `label|host:port|secretName`, with one entry for each engine.
 - `widgets/77-pi.owl`, the sources `nx` and `dl`.
-
-The repository uses `127.0.0.1` as a placeholder. Change the two addresses to
-the address of your own machines.
 
 The model names in the `pi` widget come from the file
 `~/.pi/agent/models.json`.
