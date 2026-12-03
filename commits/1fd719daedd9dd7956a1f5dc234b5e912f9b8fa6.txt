@@ -1,0 +1,17 @@
+repository: serhii/omalauncher-widgets
+commit: 1fd719daedd9dd7956a1f5dc234b5e912f9b8fa6
+date: 2026-12-03T13:59:48+02:00
+author: omalauncher <omalauncher@localhost>
+branches: main
+
+message:
+Replace the private engine addresses with placeholders
+The repository is public. The engine hosts stay in widgets/77-pi.owl and in
+the ENGINES variable of helpers/llm-engines; both files now use 127.0.0.1 and
+the README says where to change them.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
